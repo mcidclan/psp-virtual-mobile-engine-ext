@@ -93,7 +93,7 @@ void loadContext() {
       
     // (BASE_0 + BASE_1) `(back[n] + front[n]) >> k`
     const u32 mux = vme_mux(BASE_1, BASE_0);
-    vme_pe2(vme_fu(PRIMARY), mux, 0x00010000); // 0x52010000
+    vme_pe2(vme_fu(PRIMARY), mux, 0x00030000); // 0x52010000
     
     // write the result to BASE_2 scratchpad with a 14-cycle skew
     vme_pe2(agu_write(MODE), VME_DEF_MODE, vme_cyc(0x0e));

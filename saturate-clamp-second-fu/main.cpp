@@ -77,7 +77,7 @@ void runContext() {
   
   const int count = 16 - 1;
   const int sat = 7 << 7;
-  const u32 add = fu_op(ADD, IBUF, RSHIFT);
+  const u32 add = fu_op(ADD, IBUF, CONST);
   const u32 clamp = fu_op(CLAMP, BACK);
   const u32 maxClamp = 0x7fffff;
   const u32 minClamp = 0;

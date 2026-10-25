@@ -22,14 +22,14 @@ VME_DEBUG_SET_BUFFER_WORD_COUNT(32);
 meLibSetSharedUncached32(10);
 #define meCounter    (meLibSharedMemory[0])
 
-// (back[n] + front[n]) >> k
+// (back[n] + front[n])
 VME_LIB_CONTEXT_BUILDER(setupAddContext, param, {
   
   vme_icn(INPUT, 0);
   vme_icn(FLOW, VME_DEF_MAPPER);
   vme_icn(ARCH, VME_DEF_MAPPER);
     
-  const u32 op = 0x00010000; // add
+  const u32 op = 0x00030000; // add
   const u32 mux = vme_mux(BASE_0, TOP_0);
   vme_pe0(vme_fu(PRIMARY), mux, op);
   

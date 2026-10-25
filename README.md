@@ -14,16 +14,17 @@ The following sample code has been written using a PSP Slim, and you will need a
 
 | Sample | Slim | Phat |
 |---|---|---|
-| [mat4x4-mul-distributed](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-distributed/README.md) | ok | todo |
-| [mat4x4-mul-host-batching](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-host-batching/README.md) | ok | todo |
-| [mat4x4-mul-reset-acc](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-reset-acc/README.md) | ok | todo |
+| [fft-dif-16-point-radix-2](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/fft-dif-16-point-radix-2/README.md) | ok | todo |
+| [mat4x4-mul-distributed](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-distributed/README.md) | ok | ok |
+| [mat4x4-mul-host-batching](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-host-batching/README.md) | ok | ok |
+| [mat4x4-mul-reset-acc](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-reset-acc/README.md) | ok | ok |
 | [mat4x4-mul-batch](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat4x4-mul-batch/README.md) | ok | todo |
-| [mat3x3-mul-batch-q8](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat3x3-mul-batch-q8/README.md) | ok | todo |
+| [mat3x3-mul-batch-q8](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/mat3x3-mul-batch-q8/README.md) | ok | ok |
 | [pico-ai](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/pico-ai/README.md) | ok | todo |
 | [poc-from-custom-core](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/poc-from-custom-core/README.md) | ok | ok |
-| [saturate-clamp-second-fu](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/saturate-clamp-second-fu/README.md) | ok | todo |
-| [switching-ram-context](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/switching-ram-context/README.md) | ok | todo |
-| [texture-processing](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/texture-processing/README.md) | ok | todo |
+| [saturate-clamp-second-fu](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/saturate-clamp-second-fu/README.md) | ok | ok |
+| [switching-ram-context](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/switching-ram-context/README.md) | ok | ok |
+| [texture-processing](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/texture-processing/README.md) | ok | ok |
 | [32bits-precision-output](https://github.com/mcidclan/psp-virtual-mobile-engine-ext/blob/main/32bits-precision-output/README.md) | ok | todo |
 
 # Technical Note
