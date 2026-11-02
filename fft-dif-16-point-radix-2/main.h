@@ -66,12 +66,14 @@ const int IMAG_TWIDDLES[] = {
  */
  
 // Multi-tone signal (Harmonic 1 + Harmonic 3), amplitude max 2.0f
-const int sampleReal7[16] __attribute__((aligned(16))) = {
+const int sampleReal7[SAMPLE_SIZE] __attribute__((aligned(16))) = {
     
     F2Q( 2.000000f), F2Q( 1.306563f), F2Q( 0.000000f), F2Q(-0.541196f),
     F2Q( 0.000000f), F2Q( 0.541196f), F2Q( 0.000000f), F2Q(-1.306563f),
     F2Q(-2.000000f), F2Q(-1.306563f), F2Q( 0.000000f), F2Q( 0.541196f),
-    F2Q( 0.000000f), F2Q(-0.541196f), F2Q( 0.000000f), F2Q( 1.306563f)
+    F2Q( 0.000000f), F2Q(-0.541196f), F2Q( 0.000000f), F2Q( 1.306563f),
+    
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
 };
 
 // Pure sine wave (first harmonic)
